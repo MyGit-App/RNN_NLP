@@ -79,7 +79,7 @@ def load_tokenizer():
 
 model = load_model()
 tokenizer = load_tokenizer()
-label_encoder = joblib.load("label_encoder.pkl")
+label_encoder = joblib.load("Label_encoder.pkl")
 
 # ==========================================================
 # SIDEBAR
